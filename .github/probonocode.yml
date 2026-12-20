@@ -1,0 +1,5 @@
+max_open_prs: 3
+label: agent-ready
+review: any_other_donor
+merge: people_only
+ai_policy: AI-written pull requests are welcome here; this is a practice repository.
